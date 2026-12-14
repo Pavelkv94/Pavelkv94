@@ -1,6 +1,6 @@
-# Pavel Kazlou
+# Forward Deployed Engineer
 
-**Forward Deployed Engineer** · Applied AI & Full-Stack Development
+**Applied AI · Full-Stack Development**
 
 I build AI systems that fit into the tools and workflows teams already use. I like to start with a problem people face every day, prototype a solution with them and stay involved through deployment.
 
